@@ -74,3 +74,12 @@ Thumbs.db
 *.db
 *.sqlite
 *.sqlite3
+
+# Local ticket worktrees and private recovery state
+/.worktrees/
+/.subactor/leases/
+/.subactor/sessions/
+/.subactor/recovery/
+/.subactor/receipts/
+/.subactor/cache/
+/.subactor/snapshots/
