@@ -235,9 +235,10 @@ class ErrorFixerSkill(BaseSkill):
             )
             output = (result.stdout + result.stderr)[:2000]
             ok = result.returncode == 0
+            icon = "\u2705" if ok else "\u274c"
             return SkillResult(
                 success=ok,
-                message=f"{'\u2705' if ok else '\u274c'} {fix_cmd} (exit: {result.returncode})",
+                message=f"{icon} {fix_cmd} (exit: {result.returncode})",
                 output=output,
                 clipboard_text=output.strip(),
             )

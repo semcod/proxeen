@@ -100,8 +100,8 @@ class VLMOCREngine(BaseOCREngine):
         try:
             import litellm
             self._litellm = litellm
-        except ImportError:
-            raise RuntimeError("litellm not installed. Run: pip install litellm")
+        except ImportError as exc:
+            raise RuntimeError("litellm not installed. Run: pip install litellm") from exc
 
         # Resolve API key from env if not provided
         if not self.api_key:
