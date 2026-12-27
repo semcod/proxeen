@@ -44,3 +44,4 @@ Najpierw przeczytaj ten plik, potem przejdz do dokumentu dla swojej roli.
 - Potrzebujesz analizowac decyzje pipeline i logi nfo? -> `observability.md`
 - Potrzebujesz uruchomic testy regresyjne/smoke? -> `testing.md`
 - Potrzebujesz uruchomic projekt od zera? -> `QUICKSTART.md` / `INSTALL.md`
+- [../errors/README.md](../errors/README.md) - katalog bledow runtime
